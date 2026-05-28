@@ -1,0 +1,16 @@
+body{
+max-withd 800px;
+margin: 0 auto;
+}
+
+
+header{
+    background-color: aquamarine;
+    color:black;
+    text-align: center
+}
+
+main{
+    background-color: aquamarine;
+    color:rgb(0, 128, 117)
+}
