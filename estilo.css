@@ -1,16 +1,29 @@
 body{
-max-withd 800px;
-margin: 0 auto;
+    max-width: 800px;
+    margin: 0 auto;
 }
-
 
 header{
     background-color: aquamarine;
     color:black;
-    text-align: center
+    text-align: center;
 }
 
 main{
     background-color: aquamarine;
-    color:rgb(0, 128, 117)
+    color:rgb(0, 128, 117);
+    max-width: 800px;
+    margin:0 auto;
+    padding: 16px;
+    display: flex;
 }
+
+ img{
+    width: 80px;
+    height: 80px;
+ }
+
+ div p{
+    font-weight: bold;
+ }
+
