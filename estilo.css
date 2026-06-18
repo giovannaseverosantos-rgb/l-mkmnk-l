@@ -3,15 +3,15 @@ body{
     margin: 0 auto;
 }
 
-header{
+ header{
     background-color: aquamarine;
-    color:black;
+    color:rgb(0, 0, 0);
     text-align: center;
 }
 
-main{
+ main{
     background-color: aquamarine;
-    color:rgb(0, 128, 117);
+    color:rgb(0, 0, 0);
     max-width: 800px;
     margin:0 auto;
     padding: 16px;

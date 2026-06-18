@@ -19,9 +19,19 @@
         <h2>Meu primeiro post</h2>
         <p class="artigo-autor">Por: Giovanna Souza</p>
         <p>Sejam bem vindos ao meu blog! Vai ser uma viagem muito louca.</p>
-    </div>
+    <div>
+       <button>Curtir<span>0</span></button>
     </main>  
 </body>
+<script>
+    const botao = document.querySelector("button");
+    botao.addEventiListener("click", botaoClicado);
+
+    function botaoClicado(){
+        let texto = botao.querySelector("span")
+        texto.textContent++;
+    }
+</script>
 
 </html>
 
